@@ -28,6 +28,35 @@ Plutôt que de conserver une structure tabulaire à plat (15 colonnes), les donn
 
 ```json
 {
+  "_id": "ObjectId (Clé primaire unique générée par MongoDB)",
+  "patient": {
+    "name": "String (Normalisé en Title Case, indexé)",
+    "age": "Integer (Int32)",
+    "gender": "String",
+    "blood_type": "String"
+  },
+  "medical_details": {
+    "condition": "String (Indexé)",
+    "medication": "String",
+    "test_results": "String"
+  },
+  "hospital_stay": {
+    "hospital": "String",
+    "doctor": "String",
+    "admission_type": "String",
+    "room_number": "Integer (Int32)",
+    "date_of_admission": "Date (ISODate UTC, indexé)",
+    "discharge_date": "Date (ISODate UTC)"
+  },
+  "billing": {
+    "insurance_provider": "String",
+    "amount": "Double / Float (Arrondi à 2 décimales)"
+  }
+}
+
+## Exemple de document inséré dans la collection `admissions` :
+
+{
   "_id": "ObjectId('...')",
   "patient": {
     "name": "Bobby Jackson",

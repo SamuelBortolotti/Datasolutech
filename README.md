@@ -99,7 +99,7 @@ Conformément aux bonnes pratiques de sécurité et au **principe du moindre pri
 
 ---
 
-## 🚀 Installation et exécution
+##  Installation et exécution
 
 ### Prérequis
 * [Docker Desktop](https://docker.com) installé et démarré.

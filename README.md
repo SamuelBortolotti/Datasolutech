@@ -107,7 +107,7 @@ Conformément aux bonnes pratiques de sécurité et au **principe du moindre pri
 ### Lancer la migration et les tests
 1. Cloner le dépôt et se placer à la racine du projet :
    ```bash
-   git clone https://github.com
+   git clone https://github.com/SamuelBortolotti/Datasolutech
    cd Datasolutech
    ```
 2. Initialiser le fichier des variables d'environnement à partir du modèle :

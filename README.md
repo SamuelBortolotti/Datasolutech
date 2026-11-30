@@ -99,22 +99,27 @@ Conformément aux bonnes pratiques de sécurité et au **principe du moindre pri
 
 ---
 
-##  Installation et exécution
+## 🚀 Installation et exécution
 
 ### Prérequis
 * [Docker Desktop](https://docker.com) installé et démarré.
 
-### Lancer la migration et les tests en une commande
+### Lancer la migration et les tests
 1. Cloner le dépôt et se placer à la racine du projet :
    ```bash
-   git clone https://github.com/SamuelBortolotti/Datasolutech
-   cd datasolutech-migration
+   git clone https://github.com
+   cd Datasolutech
    ```
-2. Démarrer l'infrastructure en arrière-plan :
+2. Initialiser le fichier des variables d'environnement à partir du modèle :
+   ```bash
+   cp .env.example .env
+   ```
+   *(Sous Windows PowerShell/CMD, vous pouvez aussi utiliser `copy .env.example .env`).*
+3. Démarrer l'infrastructure en arrière-plan :
    ```bash
    docker compose up -d --build
    ```
-3. Vérifier les logs de migration et le résultat des tests automatisés (`pytest`) :
+4. Vérifier les logs de migration et le résultat des tests automatisés (`pytest`) :
    ```bash
    docker logs datasolutech_migration
    ```
